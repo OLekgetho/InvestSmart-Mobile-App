@@ -1,0 +1,9 @@
+[submodule "InvestSmart"]
+	path = InvestSmart
+	url = https://github.com/OLekgetho/InvestSmart
+[submodule "InvestSmart-YFinance-API"]
+	path = InvestSmart-YFinance-API
+	url = https://github.com/OLekgetho/InvestSmart-YFinance-API
+[submodule "InvestSmart-React-Native"]
+	path = InvestSmart-React-Native
+	url = https://github.com/OLekgetho/InvestSmart-React-Native
